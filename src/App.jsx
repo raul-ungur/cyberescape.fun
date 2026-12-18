@@ -6,7 +6,7 @@ import Game_hard from "./Game_hard.jsx";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/cyberescape.fun" >
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/game" element={<Game />} />
