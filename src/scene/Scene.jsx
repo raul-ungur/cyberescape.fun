@@ -6,7 +6,7 @@ import Ground from "../components/Ground";
 import CameraFollow from "./CameraFollow.jsx";
 import Obstacles from "../components/Obstacles";
 import Walls from "../components/Walls";
-import Sky from "../components/Sky";
+import Sky from "../components/sky";
 import Music from "../components/Music";
 
 export default function Scene({ mobileControls, setMobileControls }) {
